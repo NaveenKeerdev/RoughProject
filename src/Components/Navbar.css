@@ -1,0 +1,71 @@
+.navbar-menu {
+  display: block;
+  gap: 1rem;          /* Similar to Bootstrap gap-3 */
+  font-size: 0.875rem; /* Similar to Bootstrap small */
+  color: #212529;      /* Similar to Bootstrap text-dark */
+  margin-top: -45px;
+  margin-right: 50px;
+  list-style: none;
+  padding: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+.p{
+    color: #000;
+    margin-left: 25px;
+}
+.underline {
+    display: none;
+    width: 50px;
+    background-color: black;
+    color: black;
+    height: 5px;
+}
+
+a.active .underline {
+    display: block;
+     background-color: black;
+    color: black;
+    margin-top: 20px;
+}
+i{
+    margin-top: -80px;
+    margin-left: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    
+}
+.profile{
+     margin-right: 900px;
+     margin-top: -800px;
+}
+.dropdown-content {
+  display: none;
+  min-width: 150px;
+  z-index: 1000;
+}
+
+.profile-dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content p {
+  cursor: pointer;
+  margin: 0;
+  padding: 6px 10px;
+}
+
+.dropdown-content p:hover {
+  background-color: #f1f1f1;
+  color: #000;
+}
+
+.profile-dropdown{
+    margin-top: -77px;
+    margin-right: 100px;
+}
+@media (min-width: 576px) {
+  .navbar-menu {
+    display: flex;
+  }
+}
